@@ -1,5 +1,7 @@
 # Invoice Numbering Gap Detector
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Paste invoice numbers (one per line, optional prefix) -> missing numbers in the sequence, duplicates, and out-of-order entries.
 
 ## Run
